@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SaludCitas — Solicitar Cita</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!--Banner -->
+  <div class="proto-banner">
+    ⚙️ Prototipo · Sistema de Gestión de Citas · Puerto Berrío · Datos simulados
+  </div>
+
+  <div class="app-layout">
+
+   <!--Barrera lateral-->
+
+    <nav class="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo-icon">🏥</div>
+        <div class="sidebar-logo-text">
+          <strong>SaludCitas</strong>
+          <span>Puerto Berrío</span>
+        </div>
+      </div>
+
+      <div class="sidebar-nav">
+        <div class="nav-label">Principal</div>
+
+        <a href="dashboard.html" class="nav-item">
+          <span>📊</span> Inicio
+        </a>
+        <a href="SolicitarCita.html" class="nav-item activo">
+          <span>➕</span> Solicitar cita
+        </a>
+        <a href="notificaciones.html" class="nav-item">
+          <span>🔔</span> Notificaciones
+          <span class="nav-badge">2</span>
+        </a>
+
+        <div class="nav-label">Sistema</div>
+
+        <a href="panel-IA.html" class="nav-item">
+          <span>🤖</span> IA
+        </a>
+        <a href="admin.html" class="nav-item">
+          <span>🏢</span> Panel Admin
+        </a>
+      </div>
+
+      <div class="sidebar-user">
+        <div class="user-avatar">JP</div>
+        <div class="user-info">
+          <strong>Raul Perea</strong>
+          <span>Paciente</span>
+        </div>
+        <a href="index.html">
+          <button class="btn-salir" title="Cerrar sesión">↩</button>
+        </a>
+      </div>
+    </nav>
+
+    <!--CONTENIDO -->
+
+    <main class="main-content">
+
+      <div class="page-header">
+        <h2>Solicitar nueva cita 📋</h2>
+        <p>Complete el formulario para asignar su cita médica</p>
+      </div>
+
+      <div class="section-card">
+        <div class="section-card-header">
+          <h3>Datos de la cita</h3>
+        </div>
+
+        <!--Formularios-->
+
+        <div class="form-grid">
+
+          <div class="form-group">
+            <label>Tipo de consulta</label>
+            <select>
+              <option>Medicina general</option>
+              <option>Odontología</option>
+              <option>Ortopedia</option>
+              <option>Pediatría</option>
+              <option>Ginecología</option>
+              <option>Cardiologia</option>
+              <option>Urgencias</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Médico disponible</label>
+            <select>
+              <option>Dr. García — Medicina General</option>
+              <option>Dra. Martínez — Odontología</option>
+              <option>Dra. Murillo — Ortopedia</option>
+              <option>Dr. López — Pediatría</option>
+               <option>Dr. Palacios — Ginecología</option>
+              <option>Dra. Torres — Cardiologia</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Fecha preferida</label>
+            <input type="date" value="2025-07-12">
+          </div>
+
+          <div class="form-group">
+            <label>Hora disponible</label>
+            <select>
+              <option>8:00 AM</option>
+              <option selected>9:00 AM</option>
+              <option>10:00 AM</option>
+              <option>2:00 PM</option>
+              <option>3:00 PM</option>
+              <option>4:00 PM</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Tipo de paciente</label>
+            <select>
+              <option>Regular</option>
+              <option>Urgente</option>
+              <option>Prioritario (adulto mayor)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Canal de notificación</label>
+            <select>
+              <option>WhatsApp + SMS</option>
+              <option>Solo SMS</option>
+              <option>Solo Email</option>
+            </select>
+          </div>
+
+          <div class="form-group span2">
+            <label>Motivo de la consulta</label>
+            <textarea placeholder="Describa brevemente el motivo de su consulta...">Dolor de cabeza frecuente y mareos desde hace 3 días.</textarea>
+          </div>
+
+        </div>
+
+        <!--Aviso del modulo IA -->
+        <div class="ia-aviso">
+          <div class="ia-icono">🤖</div>
+          <div class="ia-texto">
+            <strong>Análisis IA</strong>
+            <p>
+              El sistema evaluó su historial de asistencia. Se detectó riesgo de
+              inasistencia <strong>BAJO (18%)</strong>. Se asignará un recordatorio
+              automático 24h antes de su cita.
+              <a href=panel-IA.html style="color:var(--azul);">Ver análisis completo →</a>
+            </p>
+          </div>
+        </div>
+
+        <!--Bontón-->
+        <div style="padding: 16px 20px; display:flex; gap:10px; border-top: 1px solid var(--gris-borde);">
+          <a href="confirmacion.html">
+            <button class="btn btn-azul"> Confirmar</button>
+          </a>
+          <a href="dashboard.html">
+            <button class="btn btn-outline">Cancelar</button>
+          </a>
+        </div>
+
+      </div>
+
+      <!--Flujo de información-->
+
+      <div class="section-card">
+        <div class="section-card-header">
+          <h3>¿Cómo funciona el sistema?</h3>
+        </div>
+        <div style="padding: 20px; display:flex; flex-direction:column; gap:12px;">
+
+          <div style="display:flex; align-items:flex-start; gap:12px;">
+            <div style="width:26px; height:26px; border-radius:50%; background:var(--azul); color:white; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700; flex-shrink:0;">1</div>
+            <div>
+              <strong style="font-size:13px;">Usuario llena el formulario</strong>
+              <p style="font-size:12px; color:var(--gris-texto); margin-top:2px;">Selecciona especialidad, médico y fecha desde la interfaz web</p>
+            </div>
+          </div>
+
+          <div style="display:flex; align-items:flex-start; gap:12px;">
+            <div style="width:26px; height:26px; border-radius:50%; background:var(--azul); color:white; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700; flex-shrink:0;">2</div>
+            <div>
+              <strong style="font-size:13px;">El Backend procesa la solicitud</strong>

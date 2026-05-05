@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SaludCitas — Panel Paciente</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <!--Banner-->
+
+  <div class="proto-banner">
+    ⚙️ Prototipo · Sistema de Gestión de Citas · Puerto Berrío · Datos simulados
+  </div>
+
+  <div class="app-layout">
+
+   <!--Barrera lateral -->
+
+    <nav class="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo-icon">🏥</div>
+        <div class="sidebar-logo-text">
+          <strong>SaludCitas</strong>
+          <span>Puerto Berrío</span>
+        </div>
+      </div>
+
+      <div class="sidebar-nav">
+        <div class="nav-label">Principal</div>
+
+        <a href="dashboard.html" class="nav-item activo">
+          <span>📊</span> Inicio
+        </a>
+        <a href="SolicitarCita.html" class="nav-item">
+          <span>➕</span> Solicitar cita
+        </a>
+        <a href="notificaciones.html" class="nav-item">
+          <span>🔔</span> Notificaciones
+          <span class="nav-badge">2</span>
+        </a>
+
+        <div class="nav-label">Sistema</div>
+
+        <a href="panel-IA.html" class="nav-item">
+          <span>🤖</span> IA
+        </a>
+        <a href="admin.html" class="nav-item">
+          <span>🏢</span> Panel Admin
+        </a>
+      </div>
+
+      <div class="sidebar-user">
+        <div class="user-avatar">JP</div>
+        <div class="user-info">
+          <strong>Raul Perea</strong>
+          <span>Paciente</span>
+        </div>
+        <a href="index.html">
+          <button class="btn-salir" title="Cerrar sesión">↩</button>
+        </a>
+      </div>
+    </nav>
+
+    <!--Contendo -->
+
+    <main class="main-content">
+
+      <div class="page-header">
+        <h2>Bienvenido, Raul</h2>
+        <p>Centro de Salud Municipal de Puerto Berrío</p>
+      </div>
+
+      <!--Las métricas -->
+
+      <div class="metric-grid">
+        <div class="metric-card mc-azul">
+          <div class="mc-label">Citas activas</div>
+          <div class="mc-valor" style="color:var(--azul)">2</div>
+          <div class="mc-sub">Próxima: 12 jul · 9:00 AM</div>
+        </div>
+        <div class="metric-card mc-verde">
+          <div class="mc-label">Historial</div>
+          <div class="mc-valor" style="color:var(--verde)">8</div>
+          <div class="mc-sub">Citas anteriores</div>
+        </div>
+        <div class="metric-card mc-naranja">
+          <div class="mc-label">Pendientes</div>
+          <div class="mc-valor" style="color:var(--naranja)">1</div>
+          <div class="mc-sub">Requiere confirmación</div>
+        </div>
+        <div class="metric-card mc-rojo">
+          <div class="mc-label">Canceladas</div>
+          <div class="mc-valor" style="color:var(--rojo)">0</div>
+          <div class="mc-sub">Este mes</div>
+        </div>
+      </div>
+
+      <!--ACCiones rapidas-->
+
+      <div class="section-card">
+        <div class="section-card-header">
+          <h3>Acciones rápidas</h3>
+        </div>
+        <div class="acciones-grid">
+          <a href="SolicitarCita.html" class="accion-card">
+            <div class="accion-icono">📋</div>
+            <div class="accion-nombre">Solicitar cita</div>
+          </a>
+          <a href="notificaciones.html" class="accion-card">
+            <div class="accion-icono">🔔</div>
+            <div class="accion-nombre">Notificaciones</div>
+          </a>
+          <a href="panel-IA.html" class="accion-card">
+            <div class="accion-icono">🤖</div>
+            <div class="accion-nombre">IA</div>
+          </a>
+          <a href="admin.html" class="accion-card">
+            <div class="accion-icono">🏢</div>
+            <div class="accion-nombre">Vista admin</div>
+          </a>
+        </div>
+      </div>
+
+      <!--Tabla de citas -->
+
+      <div class="section-card">
+        <div class="section-card-header">
+          <h3>Mis próximas citas</h3>
+          <a href="SolicitarCita.html">
+            <button class="btn btn-azul btn-sm">+ Nueva cita</button>
+          </a>
+        </div>
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th>Fecha</th>
+              <th>Hora</th>
+              <th>Especialidad</th>
+              <th>Médico</th>
+              <th>Estado</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>12/07/2026</td>
+              <td>9:00 AM</td>
+              <td>Medicina general</td>
+              <td>Dr. Domínguez</td>
+              <td><span class="badge badge-verde">Confirmada</span></td>
+              <td>
+                <a href="confirmacion.html">
+                  <button class="btn btn-outline btn-sm">Ver detalle</button>
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td>18/07/2026</td>
+              <td>2:30 PM</td>
+              <td>Odontología</td>
+              <td>Dra. Ospina</td>
+              <td><span class="badge badge-naranja">Pendiente</span></td>
+              <td>
+                <button class="btn btn-outline btn-sm">Confirmar</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </main>
+  </div>
+
+</body>
+</html>

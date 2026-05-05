@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SaludCitas — Notificaciones</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <!--Bannerr -->
+  <div class="proto-banner">
+    ⚙️ Prototipo · Sistema de Gestión de Citas · Puerto Berrío · Datos simulados
+  </div>
+
+  <div class="app-layout">
+
+   <!--Barrera lateral -->
+    <nav class="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo-icon">🏥</div>
+        <div class="sidebar-logo-text">
+          <strong>SaludCitas</strong>
+          <span>Puerto Berrío</span>
+        </div>
+      </div>
+
+      <div class="sidebar-nav">
+        <div class="nav-label">Principal</div>
+
+        <a href="dashboard.html" class="nav-item">
+          <span>📊</span> Inicio
+        </a>
+        <a href="SolicitarCita.html" class="nav-item">
+          <span>➕</span> Solicitar cita
+        </a>
+        <a href="notificaciones.html" class="nav-item activo">
+          <span>🔔</span> Notificaciones
+          <span class="nav-badge">2</span>
+        </a>
+
+        <div class="nav-label">Sistema</div>
+
+        <a href="panel-IA.html" class="nav-item">
+          <span>🤖</span> IA
+        </a>
+        <a href="admin.html" class="nav-item">
+          <span>🏢</span> Panel Admin
+        </a>
+      </div>
+
+      <div class="sidebar-user">
+        <div class="user-avatar">JP</div>
+        <div class="user-info">
+          <strong>Raul Perea</strong>
+          <span>Paciente</span>
+        </div>
+        <a href="index.html">
+          <button class="btn-salir" title="Cerrar sesión">↩</button>
+        </a>
+      </div>
+    </nav>
+
+    <!--CONTENIDO -->
+    <main class="main-content">
+
+      <div class="page-header">
+        <h2>Centro de notificaciones</h2>
+        <p>Historial de mensajes enviados por el sistema</p>
+      </div>
+
+      <!--WhatsApp-->
+      <div class="notif-card notif-whatsapp">
+        <div class="notif-header">
+          💬 WhatsApp — Recordatorio enviado
+          <span class="badge badge-verde" style="margin-left:auto;">Entregado ✓✓</span>
+        </div>
+        <div class="notif-cuerpo">
+          <div class="notif-burbuja">
+            <strong style="color:var(--azul);">
+              SaludCitas · Centro de Salud Puerto Berrío
+            </strong>
+            <br><br>
+            Hola <strong>Juan</strong>, le recordamos que tiene una cita médica
+            mañana <strong>12/07/2026 a las 9:00 AM</strong> con el
+            <strong>Dr. García</strong> en el Centro de Salud Municipal.
+            <br><br>
+            Para gestionar su cita responda:<br>
+            ✅ <strong>SI</strong> — Confirmar asistencia<br>
+            ❌ <strong>NO</strong> — Cancelar cita<br>
+            🔄 <strong>CAMBIAR</strong> — Reprogramar cita
+            <div class="notif-hora">
+              11/07/2026 · 8:00 AM
+              <span class="notif-estado"> · Entregado ✓✓</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SMS -->
+      <div class="notif-card notif-sms">
+        <div class="notif-header">
+          💬 SMS — Recordatorio enviado
+          <span class="badge badge-azul" style="margin-left:auto;">Enviado ✓</span>
+        </div>
+        <div class="notif-cuerpo">
+          <div class="notif-burbuja">
+            SALUDCITAS: Recuerda tu cita manana 12/07/26 a las 9:00 AM
+            con Dr. Garcia en Centro de Salud Municipal Puerto Berrio.
+            Confirma respondiendo SI o cancela con NO.
+            <div class="notif-hora">
+              11/07/2026 · 8:02 AM
+              <span class="notif-estado"> Enviado ✓</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!--CORREO ELECTRONICO -->
+      <div class="notif-card notif-email">
+        <div class="notif-header">
+          📧 Email — Confirmación de registro
+          <span class="badge badge-naranja" style="margin-left:auto;">Entregado ✓</span>
+        </div>
+        <div class="notif-cuerpo">
+          <div class="notif-burbuja">
+            <strong>
+              Asunto: Confirmación de su cita médica — SaludCitas
+            </strong>
+            <br><br>
+            Estimado <strong>Raul Perea</strong>,
+            <br><br>
+            Su cita ha sido registrada exitosamente en el sistema:
+            <br><br>
+            · Especialidad: Medicina General<br>
+            · Médico: Dr. García<br>
+            · Fecha: 12 de julio de 2026 - 9:00 AM<br>
+            · Lugar: Centro de Salud Municipal, Puerto Berrío
+            <br><br>
+            Si no puede asistir, por favor cancele con al menos
+            5 horas de anticipación respondiendo este correo.
+            <div class="notif-hora">
+              10/07/2026 · 3:15 PM
+              <span class="notif-estado"> Entregado ✓</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!--Nota ética-->
+
+      <div class="etica-box">
+        <strong>🔒 Privacidad y protección de datos</strong>
+        Las notificaciones son enviadas únicamente al número y correo registrado por el paciente. 
+        El sistema no comparte datos personales con terceros. 
+        Todos los mensajes están cifrados, conforme a los principios éticos del sistema y la normativa colombiana de protección de datos (Ley 1581 de 2012).
+      </div>
+
+    <!-- Botón de volver -->
+
+      <div style="margin-top: 8px;">
+        <a href="dashboard.html">
+          <button class="btn btn-outline">← Volver al inicio</button>
+        </a>
+        <a href="panel-IA.html" style="margin-left:10px;">
+          <button class="btn btn-azul">Ver módulo IA →</button>
+        </a>
+      </div>
+
+    </main>
+  </div>
+
+</body>
+</html>

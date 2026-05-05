@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SaludCitas — Cita Confirmada</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!--BANNER-->
+
+  <div class="proto-banner">
+    ⚙️ Prototipo · Sistema de Gestión de Citas · Puerto Berrío · Datos simulados
+  </div>
+
+  <div class="app-layout">
+
+    <!--BARRA LATERAL-->
+
+    <nav class="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo-icon">🏥</div>
+        <div class="sidebar-logo-text">
+          <strong>SaludCitas</strong>
+          <span>Puerto Berrío</span>
+        </div>
+      </div>
+
+      <div class="sidebar-nav">
+        <div class="nav-label">Principal</div>
+
+        <a href="dashboard.html" class="nav-item">
+          <span>📊</span> Inicio
+        </a>
+        <a href="SolicitarCita.html" class="nav-item">
+          <span>➕</span> Solicitar cita
+        </a>
+        <a href="notificaciones.html" class="nav-item">
+          <span>🔔</span> Notificaciones
+          <span class="nav-badge">2</span>
+        </a>
+
+        <div class="nav-label">Sistema</div>
+
+        <a href="panel-IA.html" class="nav-item">
+          <span>🤖</span> IA
+        </a>
+        <a href="admin.html" class="nav-item">
+          <span>🏢</span> Panel Admin
+        </a>
+      </div>
+
+      <div class="sidebar-user">
+        <div class="user-avatar">JP</div>
+        <div class="user-info">
+          <strong>Raul Perea</strong>
+          <span>Paciente</span>
+        </div>
+        <a href="index.html">
+          <button class="btn-salir" title="Cerrar sesión">↩</button>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Contenido -->
+
+    <main class="main-content" style="display:flex; align-items:center; justify-content:center;">
+
+      <div class="confirm-card">
+
+      <!--Encabezado verde-->
+        <div class="confirm-top">
+          <div class="confirm-icono">✅</div>
+          <h2>¡Cita confirmada!</h2>
+          <p>Su cita ha sido registrada exitosamente</p>
+        </div>
+
+        <!-- detalles de la cita -->
+        <div class="confirm-detalle">
+
+          <div class="detalle-fila">
+            <span class="llave"> Paciente</span>
+            <span class="valor">Raul Perea</span>
+          </div>
+          <div class="detalle-fila">
+            <span class="llave">🏥 Especialidad</span>
+            <span class="valor">Medicina General</span>
+          </div>
+          <div class="detalle-fila">
+            <span class="llave">👨‍⚕️ Médico</span>
+            <span class="valor">Dr. García</span>
+          </div>
+          <div class="detalle-fila">
+            <span class="llave">📅 Fecha</span>
+            <span class="valor">12 de julio de 2026</span>
+          </div>
+          <div class="detalle-fila">
+            <span class="llave"> Hora</span>
+            <span class="valor">9:00 AM</span>
+          </div>
+          <div class="detalle-fila">
+            <span class="llave">📍 Lugar</span>
+            <span class="valor">Centro de Salud Municipal - Puerto Berrío</span>
+          </div>
+          <div class="detalle-fila">
+            <span class="llave">🤖 Riesgo IA</span>
+            <span class="valor">
+              <span class="badge badge-verde">Bajo — 18%</span>
+            </span>
+          </div>
+
+        </div>
+
+        <!-- Aviso notficación -->
+
+        <div style="padding: 0 24px;">
+          <div class="ia-aviso">
+            <div class="ia-icono">🔔</div>
+            <div class="ia-texto">
+              <strong>Notificación programada</strong>
+              <p>Se enviará un recordatorio por <strong>WhatsApp y SMS</strong>
+              el 11/07/2026 a las 8:00 AM - 24 horas antes de su cita.</p>
+            </div>
+          </div>
+        </div>
+
+        <!--Botones -->
+
+        <div class="confirm-acciones">
+          <a href="notificaciones.html">
+            <button class="btn btn-outline"> Ver notificación</button>
+          </a>
+          <a href="dashboard.html">
+            <button class="btn btn-azul">Volver al inicio</button>
+          </a>
+        </div>
+
+      </div>
+
+    </main>
+  </div>
+
+</body>
+</html>

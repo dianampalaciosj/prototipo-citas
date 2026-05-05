@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SaludCitas — Panel Administrativo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Banner-->
+  <div class="proto-banner">
+    ⚙️ Prototipo · Sistema de Gestión de Citas · Puerto Berrío · Datos simulados
+  </div>
+
+  <div class="app-layout">
+
+    <!-- Barrera lateral -->
+
+    <nav class="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo-icon">🏥</div>
+        <div class="sidebar-logo-text">
+          <strong>SaludCitas</strong>
+          <span>Admin</span>
+        </div>
+      </div>
+
+      <div class="sidebar-nav">
+        <div class="nav-label">Principal</div>
+
+        <a href="admin.html" class="nav-item activo">
+          <span>📊</span> Panel admin
+        </a>
+        <a href="SolicitarCita.html" class="nav-item">
+          <span>➕</span> Asignar cita
+        </a>
+        <a href="notificaciones.html" class="nav-item">
+          <span>🔔</span> Notificaciones
+          <span class="nav-badge">2</span>
+        </a>
+
+        <div class="nav-label">Sistema</div>
+
+        <a href="panel-IA.html" class="nav-item">
+          <span>🤖</span> IA
+        </a>
+        <a href="dashboard.html" class="nav-item">
+          <span>👤</span> Vista paciente
+        </a>
+      </div>
+
+      <div class="sidebar-user">
+        <div class="user-avatar" style="background:var(--naranja-claro); color:var(--naranja);">
+          AR
+        </div>
+        <div class="user-info">
+          <strong>Laura Rodríguez</strong>
+          <span>Administrativo</span>
+        </div>
+        <a href="index.html">
+          <button class="btn-salir" title="Cerrar sesión">↩</button>
+        </a>
+      </div>
+    </nav>
+
+   <!--CONTENIDO-->
+
+    <main class="main-content">
+
+      <div class="page-header">
+        <h2>Panel Administrativo 🏢</h2>
+        <p>Centro de Salud Municipal de Puerto Berrío - Gestión de citas</p>
+      </div>
+
+     <!--METRICAS-->
+
+      <div class="metric-grid">
+        <div class="metric-card mc-azul">
+          <div class="mc-label">Citas hoy</div>
+          <div class="mc-valor" style="color:var(--azul)">18</div>
+          <div class="mc-sub">Total programadas</div>
+        </div>
+        <div class="metric-card mc-verde">
+          <div class="mc-label">Confirmadas</div>
+          <div class="mc-valor" style="color:var(--verde)">13</div>
+          <div class="mc-sub">Asistencia esperada</div>
+        </div>
+        <div class="metric-card mc-naranja">
+          <div class="mc-label">Pendientes</div>
+          <div class="mc-valor" style="color:var(--naranja)">3</div>
+          <div class="mc-sub">Sin confirmar</div>
+        </div>
+        <div class="metric-card mc-rojo">
+          <div class="mc-label">Alertas IA</div>
+          <div class="mc-valor" style="color:var(--rojo)">2</div>
+          <div class="mc-sub">Riesgo alto detectado</div>
+        </div>
+      </div>
+
+      <!--Alerta de la IA-->
+
+      <div class="alerta">
+        ⚠️ <strong>2 alertas del Módulo IA:</strong> Se detectaron
+        pacientes con alto riesgo de inasistencia para hoy.
+        <a href="panel-IA.html" style="margin-left:auto;">
+          <button class="btn btn-outline btn-sm">Ver análisis IA</button>
+        </a>
+      </div>
+
+     <!--ACCIONES -->
+
+      <div class="section-card">
+        <div class="section-card-header">
+          <h3>Acciones rápidas</h3>
+        </div>
+        <div class="acciones-grid">
+          <a href="SolicitarCita.html" class="accion-card">
+            <div class="accion-icono">➕</div>
+            <div class="accion-nombre">Asignar cita</div>
+          </a>
+          <a href="panel-IA.html" class="accion-card">
+            <div class="accion-icono">🤖</div>
+            <div class="accion-nombre">Ver alertas IA</div>
+          </a>
+          <a href="notificaciones.html" class="accion-card">
+            <div class="accion-icono">🔔</div>
+            <div class="accion-nombre">Notificaciones</div>
+          </a>
+          <a href="#" class="accion-card">
+            <div class="accion-icono">📊</div>
+            <div class="accion-nombre">Reportes</div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Tabla de citas -->
+
+      <div class="section-card">
+        <div class="section-card-header">
+          <h3>Citas programadas para hoy — 12/07/2026</h3>
+          <a href="solicitar-cita.html">
+            <button class="btn btn-azul btn-sm"> Asignar cita</button>
+          </a>
+        </div>
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th>Hora</th>
+              <th>Paciente</th>
+              <th>Especialidad</th>
+              <th>Médico</th>
+              <th>Estado</th>
+              <th>Riesgo IA</th>
+              <th>Acción</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>8:00 AM</td>
+              <td>María López</td>
+              <td>Medicina general</td>
+              <td>Dr. García</td>
+              <td><span class="badge badge-naranja">Pendiente</span></td>
+              <td><span class="badge badge-rojo">Alto 78%</span></td>
+              <td>
+                <a href="panel-IA.html">
+                  <button class="btn btn-outline btn-sm">Ver IA</button>
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td>9:00 AM</td>
+              <td>Raul Perea</td>
+              <td>Medicina general</td>
+              <td>Dr. García</td>
+              <td><span class="badge badge-verde">Confirmada</span></td>
+              <td><span class="badge badge-naranja">Bajo 18%</span></td>
+              <td>
+                <a href="confirmacion.html">
+                  <button class="btn btn-outline btn-sm">Ver detalle</button>
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td>10:00 AM</td>
+              <td>Carlos Ruiz</td>
+              <td>Odontología</td>
+              <td>Dra. Martínez</td>
+              <td><span class="badge badge-verde">Confirmada</span></td>
+              <td><span class="badge badge-verde">Bajo 15%</span></td>
+              <td>
+                <button class="btn btn-outline btn-sm">Ver detalle</button>
+              </td>
+            </tr>
+            <tr>
+              <td>11:00 AM</td>
+              <td>Lucía Herrera</td>
+              <td>Pediatría</td>
+              <td>Dr. López</td>
+              <td><span class="badge badge-verde">Confirmada</span></td>
+              <td><span class="badge badge-verde">Bajo 8%</span></td>
+              <td>
+                <button class="btn btn-outline btn-sm">Ver detalle</button>
+              </td>
+            </tr>
+            <tr>
+              <td>2:00 PM</td>
+              <td>Pedro Morales</td>
+              <td>Medicina general</td>
+              <td>Dr. García</td>
+              <td><span class="badge badge-naranja">Pendiente</span></td>
+              <td><span class="badge badge-rojo">Alto 81%</span></td>
+              <td>
+                <a href="panel-IA.html">
+                  <button class="btn btn-outline btn-sm">Ver IA</button>
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td>3:00 PM</td>
+              <td>Sandra Gómez</td>
+              <td>Ginecología</td>
+              <td>Dra. Torres</td>
+              <td><span class="badge badge-verde">Confirmada</span></td>
+              <td><span class="badge badge-verde">Bajo 12%</span></td>
+              <td>
+                <button class="btn btn-outline btn-sm">Ver detalle</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </main>
+  </div>
+
+</body>
+</html>
